@@ -13,9 +13,9 @@ This repository contains my research task reports for the **Center for Advanced 
 ## Task Reports
 
 - [Task-01: Paper Reading and Summary](Reports-of-Tasks/Task-01-Report.md)
-- Task-02: Research Gap Identification *(Coming soon)*
+- [Task-02: Research Gap Identification](Reports-of-Tasks/Task-02-Report.pdf)
 
 ## Profiles
 
 - **GitHub:** [tuhin1-max](https://github.com/tuhin1-max)
-- **LinkedIn:** (https://www.linkedin.com/in/md-tuhin-ahammed/)
+- **LinkedIn:** [Md. Tuhin Ahammed](https://www.linkedin.com/in/md-tuhin-ahammed/)
